@@ -1,5 +1,5 @@
 //DLinkedList Class implementation section
-//Programmer: Maria Psomas :)
+//Programmer: Badtothebunny
 
 #include "DLinkedList.h"
 
@@ -99,3 +99,4 @@ void DLinkedList::print(const bool& front)
 	}
 		
 }
+
