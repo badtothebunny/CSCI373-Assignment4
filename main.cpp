@@ -1,5 +1,5 @@
 //This program implements a Doubly Linked List class and tests its functions.
-//Programmer: Maria Psomas :)
+//Programmer: Badtothebunny
 
 #include <iostream>
 #include "DLinkedList.h"
@@ -36,3 +36,4 @@ int main(int argc, char** argv)
 	cout<<"Printing from last to first."<<endl;
 	test.print(false);
 }
+
